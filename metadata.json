@@ -1,0 +1,6 @@
+{
+  "name": "SPA GROOM PRO",
+  "description": "Plataforma premium de gestión inteligente para spa de mascotas (perros y gatos), agendamiento 24/7, perfiles con alertas de comportamiento, control de pagos y precios dinámicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
